@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Sports Equipment Rental System | Thevanathan Punithan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-detail {
+            padding-bottom: 60px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 35px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .detail-header {
+            padding: 45px 0 30px;
+        }
+
+        .detail-header h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin: 10px 0;
+        }
+
+        .detail-header .lead {
+            max-width: 700px;
+        }
+
+        .detail-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .detail-section {
+            margin-top: 38px;
+        }
+
+        .detail-section h2 {
+            margin: 0 0 16px;
+        }
+
+        .detail-card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .detail-card p {
+            color: var(--muted);
+        }
+
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .screenshot-item {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px;
+            overflow: hidden;
+        }
+
+        .screenshot-item a {
+            display: block;
+        }
+
+        .screenshot-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .screenshot-item img:hover {
+            transform: scale(1.01);
+        }
+
+        .screenshot-item figcaption {
+            padding: 14px 8px 5px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .feature-card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .feature-card h3 {
+            color: var(--accent);
+            margin-top: 0;
+            font-size: 16px;
+        }
+
+        .feature-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .project-navigation {
+            margin-top: 45px;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 600px) {
+            .detail-card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a class="brand" href="index.html">
+            <span class="badge">T</span>
+            <span>Thevanathan</span>
+        </a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html" class="nav-btn">Contact</a></li>
+            <li>
+    <button id="theme-toggle" class="theme-toggle" type="button"
+            aria-label="Toggle dark mode" title="Toggle appearance">
+        ◐
+    </button>
+</li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project-detail">
+
+    <a href="projects.html" class="back-link">
+        ← Back to Projects
+    </a>
+
+    <!-- Project Introduction -->
+
+    <section class="detail-header">
+
+        <p class="eyebrow">SOFTWARE DEVELOPMENT</p>
+
+        <h1>Campus Sports Equipment Rental Management System</h1>
+
+        <p class="lead">
+            A C++ and MySQL-based application designed to manage
+            campus sports equipment rentals, student requests,
+            equipment availability and payment records.
+        </p>
+
+        <div class="detail-tags">
+            <span class="tag">Group Project</span>
+            <span class="tag">C++</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Database Management</span>
+        </div>
+
+    </section>
+
+    <!-- Project Overview -->
+
+    <section class="detail-section">
+
+        <h2>Project Overview</h2>
+
+        <div class="detail-card">
+
+            <p>
+                The Campus Sports Equipment Rental Management System
+                was developed to simplify the process of borrowing
+                sports equipment within a university campus.
+            </p>
+
+            <p>
+                The application allows students to register, log in
+                and view available sports equipment. Staff members
+                can manage equipment inventory, review rental requests
+                and record student payments.
+            </p>
+
+            <p>
+                The system also applies rental business rules,
+                including rental duration limits, equipment quantity
+                checking and overdue charge calculations.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Application Screenshots -->
+
+    <section class="detail-section">
+
+        <h2>Application Screenshots</h2>
+
+        <p class="lead">
+            A closer look at the actual Campus Sports Equipment
+            Rental Management System.
+            Click an image to view it in full size.
+        </p>
+
+        <div class="screenshot-gallery">
+
+            <figure class="screenshot-item">
+
+                <a href="images/rental.png" target="_blank">
+                    <img
+                        src="images/rental.png"
+                        alt="Campus Sports Equipment Rental System welcome and login screen"
+                    >
+                </a>
+
+                <figcaption>
+                    <strong>1. System Welcome and Login Screen</strong><br>
+                    Displays the main menu where students can register,
+                    log in or exit the application.
+                </figcaption>
+
+            </figure>
+
+            <figure class="screenshot-item">
+
+                <a href="images/rental-inventory.png" target="_blank">
+                    <img
+                        src="images/rental-inventory.png"
+                        alt="Campus sports equipment inventory management screen"
+                    >
+                </a>
+
+                <figcaption>
+                    <strong>2. Equipment Inventory Management</strong><br>
+                    Displays available equipment, equipment IDs,
+                    quantities and available stock.
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- Main Features -->
+
+    <section class="detail-section">
+
+        <h2>Main Features</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>Student Registration and Login</h3>
+                <p>
+                    Allows students to register accounts
+                    and securely access the system.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Equipment Management</h3>
+                <p>
+                    Allows staff to add, view, update,
+                    search and manage sports equipment.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Rental Management</h3>
+                <p>
+                    Manages student rental requests and
+                    rental durations.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Stock Availability</h3>
+                <p>
+                    Checks available equipment quantities
+                    before rental approval.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Payment Management</h3>
+                <p>
+                    Allows staff to record rental payments
+                    and manage outstanding charges.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Overdue Charge Calculation</h3>
+                <p>
+                    Calculates additional charges for
+                    overdue equipment rentals.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Navigation -->
+
+    <div class="project-navigation">
+
+        <a href="project-unibudget.html" class="btn">
+            ← Previous Project
+        </a>
+
+        <a href="project-lan.html" class="btn">
+            Next Project →
+        </a>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

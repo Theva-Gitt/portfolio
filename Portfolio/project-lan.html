@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Local Area Network Design | Thevanathan Punithan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-detail {
+            padding-bottom: 60px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 35px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .detail-header {
+            padding: 45px 0 30px;
+        }
+
+        .detail-header h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin: 10px 0;
+        }
+
+        .detail-header .lead {
+            max-width: 700px;
+        }
+
+        .detail-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .detail-section {
+            margin-top: 38px;
+        }
+
+        .detail-section h2 {
+            margin: 0 0 16px;
+        }
+
+        .detail-card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .detail-card p {
+            color: var(--muted);
+        }
+
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .screenshot-item {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px;
+            overflow: hidden;
+        }
+
+        .screenshot-item a {
+            display: block;
+        }
+
+        .screenshot-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .screenshot-item img:hover {
+            transform: scale(1.01);
+        }
+
+        .screenshot-item figcaption {
+            padding: 14px 8px 5px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .feature-card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .feature-card h3 {
+            color: var(--accent);
+            margin-top: 0;
+            font-size: 16px;
+        }
+
+        .feature-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .project-navigation {
+            margin-top: 45px;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 600px) {
+            .detail-card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a class="brand" href="index.html">
+            <span class="badge">T</span>
+            <span>Thevanathan</span>
+        </a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html" class="nav-btn">Contact</a></li>
+            <li>
+    <button id="theme-toggle" class="theme-toggle" type="button"
+            aria-label="Toggle dark mode" title="Toggle appearance">
+        ◐
+    </button>
+</li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project-detail">
+
+    <a href="projects.html" class="back-link">
+        ← Back to Projects
+    </a>
+
+    <!-- Project Introduction -->
+
+    <section class="detail-header">
+
+        <p class="eyebrow">NETWORKING</p>
+
+        <h1>Local Area Network Design</h1>
+
+        <p class="lead">
+            A group networking project focused on designing and
+            configuring a campus network using VLANs, inter-VLAN
+            routing, DHCP and network services.
+        </p>
+
+        <div class="detail-tags">
+            <span class="tag">Group Project</span>
+            <span class="tag">GNS3</span>
+            <span class="tag">VLAN</span>
+            <span class="tag">VLSM</span>
+            <span class="tag">Ubuntu Server</span>
+        </div>
+
+    </section>
+
+    <!-- Project Overview -->
+
+    <section class="detail-section">
+
+        <h2>Project Overview</h2>
+
+        <div class="detail-card">
+
+            <p>
+                This project involves designing and implementing
+                a Local Area Network using GNS3 and an Ubuntu Server
+                virtual machine.
+            </p>
+
+            <p>
+                The network design includes multiple VLANs to
+                separate different departments and devices.
+                Inter-VLAN routing enables communication between
+                the VLANs, while DHCP provides automatic IP address
+                allocation to connected devices.
+            </p>
+
+            <p>
+                The project also involves network segmentation,
+                IP addressing using VLSM, Spanning Tree Protocol
+                and the configuration of network services.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Network Topology Screenshot -->
+
+    <section class="detail-section">
+
+        <h2>Network Topology</h2>
+
+        <p class="lead">
+            The GNS3 topology illustrates the network devices
+            and their connections.
+        </p>
+
+        <div class="screenshot-gallery">
+
+            <figure class="screenshot-item">
+
+                <a href="images/lan.png" target="_blank">
+                    <img
+                        src="images/lan.png"
+                        alt="GNS3 Local Area Network topology"
+                    >
+                </a>
+
+                <figcaption>
+                    <strong>1. GNS3 Network Topology</strong><br>
+                    Shows the router, switches, connected hosts
+                    and Ubuntu Server virtual machine used
+                    in the network design.
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- Main Features -->
+
+    <section class="detail-section">
+
+        <h2>Network Components and Features</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>VLAN Configuration</h3>
+                <p>
+                    Separates network devices into different
+                    virtual LANs for better network organisation.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Inter-VLAN Routing</h3>
+                <p>
+                    Enables communication between different
+                    VLANs through router-on-a-stick configuration.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>VLSM Addressing</h3>
+                <p>
+                    Uses Variable Length Subnet Masking
+                    to allocate IP addresses efficiently.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>DHCP Configuration</h3>
+                <p>
+                    Provides automatic IP address allocation
+                    to network devices.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Spanning Tree Protocol</h3>
+                <p>
+                    Helps prevent switching loops and
+                    provides a loop-free network topology.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Ubuntu Server Services</h3>
+                <p>
+                    Involves configuring network services
+                    such as DHCP, DNS, web and TFTP.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Navigation -->
+
+    <div class="project-navigation">
+
+        <a href="project-rental.html" class="btn">
+            ← Previous Project
+        </a>
+
+        <a href="projects.html" class="btn">
+            All Projects →
+        </a>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
